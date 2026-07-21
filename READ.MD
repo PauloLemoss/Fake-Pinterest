@@ -157,5 +157,22 @@ http://127.0.0.1:5000
 - Responsividade completa
 - Paginação do feed
 
+## 📸 Demonstração
+
+### Login
+
+![Login](assets/login.png)
+
+### Cadastro
+
+![Cadastro](assets/cadastro.png)
+
+### Perfil
+
+![Perfil](assets/perfil.png)
+
+### Feed
+
+![Feed](assets/feed.png)
 
 
