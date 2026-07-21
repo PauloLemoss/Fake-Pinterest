@@ -161,18 +161,17 @@ http://127.0.0.1:5000
 
 ### Login
 
-![Login](assets/login.png)
+![Login](assets/login.jpeg)
 
 ### Cadastro
 
-![Cadastro](assets/cadastro.png)
+![Cadastro](assets/cadastro.jpeg)
 
 ### Perfil
 
-![Perfil](assets/perfil.png)
+![Perfil](assets/Perfil.jpeg)
 
 ### Feed
 
-![Feed](assets/feed.png)
-
+![Feed](assets/Feed.jpeg)
 
